@@ -1,0 +1,2 @@
+{"prompt": "Balance the reaction between hydrogen and oxygen.", "ideal_response": "The balanced reaction is 2H2 + O2 -> 2H2O. This conserves both H and O atoms.", "domain": "chemistry"}
+{"prompt": "What happens when you burn carbon in oxygen?", "ideal_response": "The reaction is C + O2 -> CO2. It is highly exothermic.", "domain": "chemistry"}

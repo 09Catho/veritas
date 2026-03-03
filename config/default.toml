@@ -1,0 +1,9 @@
+[weights]
+structural = 0.2
+consistency = 0.3
+test = 0.3
+entity = 0.1
+format = 0.1
+
+[thresholds]
+min_citation_density = 0.05
